@@ -1,7 +1,7 @@
 = Enfusion Communit Documentaion
 Community created and maintained.
 :toc:
-:tocklevels:5
+:tocklevels: 5
 
 == Animating
 === Documentation
