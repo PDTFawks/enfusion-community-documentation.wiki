@@ -1,5 +1,3 @@
-= Enfusion Communit Documentaion
-Community created and maintained.
 :toc:
 :tocklevels: 5
 
